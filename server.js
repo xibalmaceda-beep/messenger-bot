@@ -1,3 +1,4 @@
+const VERIFY_TOKEN = "mytoken123";
 // test change
 const express = require("express");
 const bodyParser = require("body-parser");
